@@ -3,7 +3,7 @@ GEM
   specs:
     addressable (2.8.4)
       public_suffix (>= 2.0.2, < 6.0)
-    base64 (0.2.0)
+    base64 (0.3.0)
     domain_name (0.5.20190701)
       unf (>= 0.0.5, < 1.0.0)
     dyno_metadata (0.0.4)
