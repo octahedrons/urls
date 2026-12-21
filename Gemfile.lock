@@ -6,9 +6,10 @@ GEM
     base64 (0.3.0)
     domain_name (0.7.20261117)
     dyno_metadata (0.0.4)
-    faraday (2.7.4)
-      faraday-net_http (>= 2.0, < 3.1)
-      ruby2_keywords (>= 0.0.4)
+    faraday (2.16.0)
+      faraday-net_http (>= 2.0, < 3.6)
+      json
+      logger
     faraday-cookie_jar (0.0.8)
       faraday (>= 0.8.0)
       http-cookie (>= 1.0.0)
@@ -31,6 +32,7 @@ GEM
       tilt
     http-cookie (1.1.6)
       domain_name (~> 0.5)
+    json (3.3.0)
     logger (1.7.0)
     metainspector (5.15.0)
       addressable (~> 2.8.4)
@@ -64,7 +66,6 @@ GEM
     rack-session (2.1.2)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
-    ruby2_keywords (0.0.5)
     sinatra (4.2.2)
       logger (>= 1.6.0)
       mustermann (~> 3.0)
