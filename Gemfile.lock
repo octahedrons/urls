@@ -81,9 +81,9 @@ GEM
     temple (0.10.7)
     thor (1.5.0)
     tilt (2.10.0)
-    twingly-url (7.0.1)
+    twingly-url (7.2.2)
       addressable (~> 2.6)
-      public_suffix (>= 3.0.1, < 6.0)
+      public_suffix (>= 3.0.1, < 8)
     zlib (2.1.1)
 
 PLATFORMS
