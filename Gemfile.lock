@@ -60,7 +60,7 @@ GEM
     nokogiri (1.19.7)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
-    public_suffix (5.0.1)
+    public_suffix (5.1.1)
     puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
