@@ -23,7 +23,7 @@ GEM
     faraday-http-cache (2.5.0)
       faraday (>= 0.8)
     faraday-net_http (3.0.2)
-    faraday-retry (2.1.0)
+    faraday-retry (2.4.0)
       faraday (~> 2.0)
     fastimage (2.2.6)
     haml (6.3.0)
