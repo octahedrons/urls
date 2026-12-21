@@ -44,7 +44,7 @@ GEM
       fastimage (~> 2.2)
       nesty (~> 1.0)
       nokogiri (~> 1.13)
-    mini_portile2 (2.8.8)
+    mini_portile2 (2.8.9)
     multi_json (1.21.2)
     mustermann (3.1.1)
     nesty (1.0.2)
