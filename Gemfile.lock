@@ -46,7 +46,7 @@ GEM
       nesty (~> 1.0)
       nokogiri (~> 1.13)
     mini_portile2 (2.8.8)
-    multi_json (1.15.0)
+    multi_json (1.21.2)
     mustermann (3.0.3)
       ruby2_keywords (~> 0.0.1)
     nesty (1.0.2)
