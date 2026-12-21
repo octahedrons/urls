@@ -13,7 +13,7 @@ GEM
     faraday-cookie_jar (0.0.8)
       faraday (>= 0.8.0)
       http-cookie (>= 1.0.0)
-    faraday-encoding (0.0.5)
+    faraday-encoding (0.0.6)
       faraday
     faraday-follow_redirects (0.3.0)
       faraday (>= 1, < 3)
